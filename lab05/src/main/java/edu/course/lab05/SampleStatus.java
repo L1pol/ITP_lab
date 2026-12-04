@@ -1,3 +1,7 @@
 package edu.course.lab05;
 
-public enum SampleStatus { NEW, READY, REJECTED }
+public enum SampleStatus {
+  NEW,
+  READY,
+  REJECTED
+}
