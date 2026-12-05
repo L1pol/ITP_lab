@@ -19,3 +19,4 @@ Windows PowerShell: `.\\mvnw.cmd -pl lab03 test`.
 DiscountPolicy отделяет расчет цены от конкретной скидки. FeatureProcessor хранит интерфейс NormalizationStrategy. MinMaxNormalization переводит значения в диапазон 0..1, а MeanCenteringNormalization вычитает среднее. Одинаковые элементы в MinMax дают нули, исходный массив сохраняется.
 
 Код и тесты подготовлены с помощью ChatGPT. Проверены локальными тестами Maven и просмотром граничных случаев.
+ 
