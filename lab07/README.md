@@ -19,3 +19,4 @@ Windows PowerShell: `.\\mvnw.cmd -pl lab07 test`.
 DataAnalytics использует последовательные потоки. filter выбирает статус, map нормализует метки, groupingBy/counting подсчитывает источники, max возвращает Optional. sorted применяет составной Comparator. Входной список остается прежним.
 
 Код и тесты подготовлены с помощью ChatGPT. Проверены локальными тестами Maven и просмотром граничных случаев.
+ 
