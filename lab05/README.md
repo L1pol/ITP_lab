@@ -19,3 +19,4 @@ Windows PowerShell: `.\\mvnw.cmd -pl lab05 test`.
 SampleFileLoader читает UTF-8 файл с заголовком id;label;source;featureCount;status. Ошибка одной строки попадает в ValidationError с номером строки, другие строки читаются дальше. Ошибка чтения всего файла превращается в DataLoadingException с исходной причиной.
 
 Код и тесты подготовлены с помощью ChatGPT. Проверены локальными тестами Maven и просмотром граничных случаев.
+ 
