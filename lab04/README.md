@@ -19,3 +19,4 @@ Windows PowerShell: `.\\mvnw.cmd -pl lab04 test`.
 SampleId состоит из набора и номера. equals сравнивает оба поля, hashCode вычисляется из тех же полей. Поэтому логически одинаковые ключи работают в HashMap. Коллизия Aa/BB показывает, что одинаковый hashCode не означает равенство. SampleRegistry предоставляет put, get, delete, contains и size.
 
 Код и тесты подготовлены с помощью ChatGPT. Проверены локальными тестами Maven и просмотром граничных случаев.
+ 
